@@ -1,0 +1,234 @@
+@import url('https://fonts.googleap8is.com/css2/family=Poppins:wght@300;400;500;600&display=swap');
+
+
+
+.row{
+    margin-left: 0;
+    margin-right: 0;
+    
+}
+
+.filmeEmDEstaque .card:hover{
+    background-color: rosybrown;
+}
+
+
+
+#bannerDiretores li{
+    background-color: black;
+}
+
+.redeSocial{
+    font-size: 40px;
+
+
+}
+.body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+}
+
+.redeSocial a{
+    color: rgb(17, 16, 16);
+}
+.redeSocial a:hover{
+    color: blueviolet;
+
+}
+
+.faleConosco p{
+    font-size: 18px;
+    
+}
+.faleConosco faleConosco{
+    font-size: 18px;
+   
+}
+
+.card img{
+
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+ 
+}
+
+
+.card-body{
+    padding: 2rem;
+ 
+}
+
+.card-body h5{
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.card-body p{
+    opacity: .7;
+
+}
+.card{
+    background: #fff;
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+    box-shadow: 4px 4px 10px rgba(0,0,0,.1);
+ 
+}
+
+
+
+
+
+
+.row{
+    margin-right: 0;
+    margin-left: 0;
+   
+}
+
+.todo{
+    display: flex;
+    gap: 2px;
+    align-items: center;
+
+    margin-left: 15px;
+
+    background-color: rgb(200, 202, 202);
+}
+
+
+.contato{
+    color: white;
+    font-size: 10px;
+}
+.contato a{
+    color: white;
+}
+.braga{
+    color: white;
+}
+.card3{
+    width: 320px;
+    border-radius: 25px;
+    background-color: rgb(189, 206, 206);
+}
+.card-dest{
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    padding: 3px;
+  
+}
+.card-dest .card-dest1{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+.slide-content{
+    margin: 0 40px;
+}
+
+    
+ 
+.image-content,
+.card-content{
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     padding: 10px 14px;
+}
+.name{
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+.descricao{
+    font-size: 14px;
+    color: rgb(23, 24, 23);
+    text-align: center;
+}
+.image-content{
+    position: relative;
+    row-gap: 5px;
+    padding: 25px;
+ 
+}
+.button{
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 8px 16px;
+    background-color: blue;
+    border-radius: 6px;
+    margin: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.button:hover{
+    background-color: #265df2;
+}
+.overlay{
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #4070f4;
+    border-radius: 25px 25px 0 25px;
+}
+.overlay::before,
+.overlay::after{
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+    height: 40px;
+    width: 40px;
+    background-color:blue;
+}
+.overlay::after{
+    border-radius:0 25px 0 0;
+    background-color:  rgb(189, 206, 206);
+}
+.slide-container{
+    display: flex;
+    flex-direction: row;
+    max-width: 1120px;
+    width: 100%;
+  
+    padding: 10px 0;
+}
+.destaque{
+    display: flex;
+    padding: 20px;
+    flex-wrap: wrap;
+ 
+    justify-content: center;
+    width: 600px;
+    height: auto;
+
+    
+}
+
+.tonto{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.quer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #046819;
+    font-size: 48px;
+    font-weight: 500;
+}

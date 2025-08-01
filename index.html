@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html">
+<meta http-equiv="X-UA-Compabible" content="IE=edge, chrome=1">
+<meta name="keyword" content="livros, biblioteca, books, autores, leitura">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" type="text/css" href="./css/icones/css/all.css">
+
+<link rel="stylesheet" type="text/css" href="./css/stilo.css">
+ <link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+
+</body>
+</html>
+
+
+    <title>Itapharma</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menuSuperior"
+                aria-controls="menuSuperior" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+
+
+        </button>
+        <div id="menuSuperior" class="collapse navbar-collapse">
+            <a href="index.html" class="navbar-brand">  Itapharma</a>
+            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+                <li class="nav-item"> <a class="nav-link" href="perfumaria.html"> Perfumaria </a></li>
+                <li class="nav-item"> <a class="nav-link" href="proteinas.html"> Proteinas </a></li>
+                <li class="nav-item"> <a class="nav-link" href="suplementos.html">Suplementos</a></li>
+               
+
+
+            </ul>
+           
+           
+        </div>
+          <a href="index.html" class="navbar-brand">  Itapharma</a>
+       
+</nav>
+
+ 
+    </div>
+
+
+
+<br>
+
+<div id="meuBanner" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <a href="#">
+                <img src="./images/perf1.jpeg" class="d-block w-100" alt="Banner boas vindas" width="400px" height="400px">
+            </a>
+        </div>
+        <div class="carousel-item">
+            <a href="#">
+                <img src="./images/cafe.jpeg" class="d-block w-100" alt="Banner boas vindas" width="400px" height="400px">
+            </a>
+        </div>
+        <div class="carousel-item">
+            <a href="#">
+                <img src="./images/prot1.jpeg" class="d-block w-100" alt="Banner boas vindas" width="400px" height="400px">
+            </a>
+        </div>
+        <div class="carousel-item">
+            <a href="#">
+                <img src="./images/perf9.jpeg" class="d-block w-100" alt="Banner boas vindas" width="400px" height="400px">
+            </a>
+        </div>
+        <div class="carousel-item">
+            <a href="#">
+                <img src="./images/Logo.png" class="d-block w-100" alt="Banner boas vindas"width="400px" height="400px">
+            </a>
+        </div>
+
+
+
+    </div>
+    <ol class="carousel-indicators">
+        <li data-target="#meuBanner" data-slide-to="0" class="active"></li>
+        <li data-target="#meuBanner" data-slide-to="1"></li>
+        <li data-target="#meuBanner" data-slide-to="2"></li>
+        <li data-target="#meuBanner" data-slide-to="3"></li>
+        <li data-target="#meuBanner" data-slide-to="4"></li>
+    </ol>
+    <a href="#meuBanner" data-slide="prev" class="carousel-control-prev">
+        <i class="fa fa-arrow-circle-right" aria-hidden="true"></i>
+    </a>
+    <a href="#meuBanner" data-slide="next" class="carousel-control-next">
+        <i class="fa fa-arrow-circle-left" aria-hidden="true"></i>
+    </a>
+
+</div>
+<br>
+
+<div id="popup" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgb(216, 9, 9); padding: 20px; border-radius: 8px    ;color: #fff ;box-shadow: 0 8px 12px rgba(224, 224, 228, 0.911);">
+  <p>Frete Gratis! Consulte Condição para sua Região.</p>
+  <p>Me chama no Zapp</p>
+  <button onclick="fecharPopup()">Fechar</button>
+</div>
+
+<script>
+  function abrirPopup() {
+    document.getElementById("popup").style.display = "block";
+  }
+
+  function fecharPopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+
+  // Exemplo: abrir o popup automaticamente após 2 segundos
+  setTimeout(abrirPopup, 2000);
+</script>
+
+
+<h1 > Escolha uma Categoria</h1>
+
+
+    <div class="slide-container">
+   <div class="slide-content">
+    <div class="card-wrapper">
+        <div class="card3">
+            <div class="image-content">
+                <span class="overlay"></span>
+                <div class="card-dest">
+                    <img src="images/perf2.jpeg" alt="cafe" class="card-dest1">
+
+                </div>
+
+            </div>
+
+            <div class="card-content">
+                <h2 class="name">Perfumaria</h2>
+                <p class="descricao">Os melhores Perfumes Importados Estão Aqui.</p>
+                <a href='perfumaria.html'><button class="button">Saiba Mais</button></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+   </div>
+
+   </div>
+   
+
+   
+    <div class="slide-container">
+   <div class="slide-content">
+    <div class="card-wrapper">
+        <div class="card3">
+            <div class="image-content">
+                <span class="overlay"></span>
+                <div class="card-dest">
+                    <img src="images/prot5.jpeg" alt="cafe" class="card-dest1">
+
+                </div>
+
+            </div>
+
+            <div class="card-content">
+                <h2 class="name">Proteinas</h2>
+                <p class="descricao">As proteínas desempenham várias funções essenciais no corpo humano</p>
+                <a href='proteinas.html'><button class="button">Saiba Mais</button></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+   </div>
+
+   </div>
+   
+    <div class="slide-container">
+   <div class="slide-content">
+    <div class="card-wrapper">
+        <div class="card3">
+            <div class="image-content">
+                <span class="overlay"></span>
+                <div class="card-dest">
+                    <img src="images/prot6.jpeg" alt="cafe" class="card-dest1">
+
+                </div>
+
+            </div>
+
+            <div class="card-content">
+                <h2 class="name">Suplementos</h2>
+                <p class="descricao"> Ajudam a evitar ou 
+                    corrigir a falta de nutrientes essenciais à saúde. 
+
+</p>
+                <a href='suplementos.html'><button class="button">Saiba Mais</button></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+   </div>
+
+   </div>
+  
+   <div>
+    <h3 class="quer">Queridinhos</h3>
+    <div class="perfum">
+      
+    <div class="card-container">
+        <div class="card">
+            <img src="./images/perf9.jpeg">
+            <div class="card-content">
+                <h3>Lacome</h3>
+                
+         
+                <a href='perfumaria.html'><button class="button">Saiba Mais</button></a>
+                
+
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="card-container">
+        <div class="card">
+            <img src="./images/perf8.jpeg">
+            <div class="card-content">
+                <h3>Lacome</h3>
+                
+         
+                <a href='perfumaria.html'><button class="button">Saiba Mais</button></a>
+                
+
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="card-container">
+        <div class="card">
+            <img src="./images/perf11.jpeg">
+            <div class="card-content">
+                <h3>Lacome</h3>
+                
+         
+                <a href='perfumaria.html'><button class="button">Saiba Mais</button></a>
+                
+
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="card-container">
+        <div class="card">
+            <img src="./images/perf12.jpeg">
+            <div class="card-content">
+                <h3>Lacome</h3>
+                
+         
+                <a href='perfumaria.html'><button class="button">Saiba Mais</button></a>
+                
+
+
+            </div>
+
+        </div>
+
+    </div>
+   </div>
+
+   
+   
+   
+        
+
+
+
+
+
+
+
+
+   
+   
+
+
+
+
+
+</main>
+
+
+<footer>
+    <img src="./images/logoitapharma.svg">
+    <div class="row">
+        <div class="faleConosco text-center col-md-6">
+            <h3> Fale Conosco: </h3>
+            <a href="https://api.whatsapp.com/send?phone=5522999251785&text=Ol%C3%A1">Itapharma </a>
+            <p>(22) 999251785<br>
+                Desenvolvido por: <a href="https://www.sasistemason.com.br" target="_blank"> sasistemas</p>
+            </a>
+        </div>
+        <div class="redeSocial text-center col-md-6">
+           <div class="redeSocial text-center col-md-6">
+            <a href="https://api.whatsapp.com/send?phone=5522999251785&text=Ol%C3%A1"> <i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/itapharmasuplementos?igsh=MTJhdnU3ZHdidWk4MA=="> <i class="fab fa-instagram"></i></a>
+           
+
+        </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Inicio botão Whatsapp - Ajuda Vitor -->
+<a href="https://api.whatsapp.com/send?phone=5522999251785&text=Ol%C3%A1" style="position:fixed;width:50px;height:50px;bottom:15px;right:15px;border-radius:50px;text-align:center;font-size:30px;z-index:999997;box-shadow: 1px 1px 2px #888;" target="_blank">
+<img src="https://cdn.awsli.com.br/1997/1997501/arquivos/whatsapp.svg" width="60" height="60" alt="Fale Conosco pelo WhatsApp">
+</a>
+<!-- fim botão WhatsApp  -->
+
+<!-- início botão Instagram - Ajuda Vitor -->
+<a href="https://www.instagram.com/itapharmasuplementos?igsh=MTJhdnU3ZHdidWk4MA==" style="position:fixed;width:50px;height:50px;bottom:75px;right:15px;border-radius:50px;text-align:center;font-size:30px;z-index:999997;box-shadow: 0px 0px 0px #888" target="_blank">
+<img src="https://cdn.awsli.com.br/1997/1997501/arquivos/instagram.svg" width="60" height="60" alt="Siga nosso Instagram">
+</a>
+<!--  fim botão Instagram  -->
+
+
+
+
+
+
+
+
+</body>
+</html>
